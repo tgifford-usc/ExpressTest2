@@ -1,0 +1,23 @@
+{
+  "name": "expresstest2",
+  "version": "1.0.0",
+  "description": "A simple express web server",
+  "homepage": "https://github.com/tgifford-usc/ExpressTest2#readme",
+  "bugs": {
+    "url": "https://github.com/tgifford-usc/ExpressTest2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tgifford-usc/ExpressTest2.git"
+  },
+  "license": "MIT",
+  "author": "tgifford-usc",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
